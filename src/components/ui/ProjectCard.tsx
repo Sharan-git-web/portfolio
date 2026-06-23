@@ -5,18 +5,7 @@ import { ArrowRight, Code } from "lucide-react";
 import Image from "next/image";
 import { MouseEvent, useRef, useState, useEffect } from "react";
 
-export interface ProjectData {
-  id: number;
-  title: string;
-  category: string;
-  description: string;
-  tech: string[];
-  highlights: string[];
-  aiCapabilities?: string[];
-  featured: boolean;
-  image?: string;
-  gradient?: string;
-}
+import { ProjectData } from "@/types";
 
 interface ProjectCardProps {
   project: ProjectData;
