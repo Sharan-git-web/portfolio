@@ -9,6 +9,8 @@ export interface ProjectData {
   featured: boolean;
   image?: string;
   gradient?: string;
+  liveUrl?: string;
+  githubUrl?: string;
 }
 
 export interface JourneyStep {

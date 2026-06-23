@@ -9,7 +9,9 @@ export const projects: ProjectData[] = [
     tech: ["LangChain", "LLMs", "Streamlit", "APIs"],
     highlights: [],
     featured: true,
-    image: "/multi-research.jpeg"
+    image: "/multi-research.jpeg",
+    liveUrl: "https://mutli-agent-research-system.streamlit.app/",
+    githubUrl: "https://github.com/Sharan-git-web/Mutli-agent-research-system"
   },
   {
     id: 2,
@@ -19,7 +21,9 @@ export const projects: ProjectData[] = [
     tech: ["React", "Node.js", "Express.js", "Supabase"],
     highlights: [],
     featured: false,
-    image: "/finsights.png"
+    image: "/finsights.png",
+    liveUrl: "https://finsights-ki8r.vercel.app/",
+    githubUrl: "https://github.com/Sharan-git-web/finsights"
   },
   {
     id: 1,
@@ -29,7 +33,9 @@ export const projects: ProjectData[] = [
     tech: ["Next.js", "React", "Supabase", "PostgreSQL"],
     highlights: [],
     featured: false,
-    image: "/hms.jpeg"
+    image: "/hms.jpeg",
+    liveUrl: "https://www.sriadithyahostels.in/",
+    githubUrl: "https://github.com/Shivaprakash001/hms"
   },
   {
     id: 4,
@@ -39,6 +45,8 @@ export const projects: ProjectData[] = [
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
     highlights: [],
     featured: false,
-    image: "/splitup.jpeg"
+    image: "/splitup.jpeg",
+    liveUrl: "https://splitup-pi.vercel.app/",
+    githubUrl: "https://github.com/Sharan-git-web/Splitup"
   }
 ];

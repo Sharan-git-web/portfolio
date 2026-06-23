@@ -144,12 +144,16 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
 
         {/* Hover Actions Overlay */}
         <div className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-black/40 backdrop-blur-[2px]">
-          <a href="#" className="flex items-center gap-2 px-6 py-2.5 bg-white text-black font-bold uppercase tracking-widest text-[10px] rounded hover:scale-105 transition-transform duration-300 shadow-[0_0_20px_rgba(255,255,255,0.2)]">
-            Launch Project <ArrowRight className="w-3 h-3" />
-          </a>
-          <a href="#" className="flex items-center gap-2 px-6 py-2.5 bg-black/50 border border-white/20 text-white font-bold uppercase tracking-widest text-[10px] rounded hover:bg-white/10 transition-colors duration-300 backdrop-blur-md">
-            <Code className="w-3 h-3" /> Source Code
-          </a>
+          {project.liveUrl && (
+            <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-6 py-2.5 bg-white text-black font-bold uppercase tracking-widest text-[10px] rounded hover:scale-105 transition-transform duration-300 shadow-[0_0_20px_rgba(255,255,255,0.2)]">
+              Launch Project <ArrowRight className="w-3 h-3" />
+            </a>
+          )}
+          {project.githubUrl && (
+            <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-6 py-2.5 bg-black/50 border border-white/20 text-white font-bold uppercase tracking-widest text-[10px] rounded hover:bg-white/10 transition-colors duration-300 backdrop-blur-md">
+              <Code className="w-3 h-3" /> Source Code
+            </a>
+          )}
         </div>
       </div>
 
